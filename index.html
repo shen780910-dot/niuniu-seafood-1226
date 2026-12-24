@@ -1,7 +1,15 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>12/25–26 行程地圖</title>
-<style>body{margin:0;background:#f5f1e8}main{overflow:auto}main>svg{display:block;width:100%;min-width:700px;height:auto;max-width:1200px;margin:auto}</style>
+<style>
+body{margin:0;background:#f5f1e8}
+main>svg,#dec26-desktop{display:block;width:100%;height:auto;max-width:1200px;margin:auto}
+main>.mobile-map{display:none}
+@media (max-width:700px){
+ main>svg:not(.mobile-map),#dec26-desktop{display:none}
+ main>.mobile-map{display:block;max-width:440px}
+}
+</style>
 </head><body>
 <main>
 <svg xmlns="http://www.w3.org/2000/svg" id="dec25-map" viewBox="0 0 1100 650" width="1100" height="650" role="img" aria-labelledby="dec25-title dec25-desc">
@@ -155,9 +163,12 @@
 <path d="M55 114L160 112M964 114L1056 111" fill="none" stroke="#c08f77" stroke-width="6" opacity=".56"/>
 <text x="69" y="620" class="dec25-note" font-size="11">手繪位置僅示意，請以車機導航為準。</text>
 </svg>
+<div id="dec26-desktop">
+<template shadowrootmode="open">
+<style>:host(#dec26-desktop)>svg{display:block;width:100%;height:auto}</style>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 910" width="1100" height="910" role="img" aria-labelledby="map-title map-desc">
 <title id="map-title">12月26日｜台南出發，東港、潮州手繪食旅地圖</title>
-<desc id="map-desc">依景點大致方位繪製的原創手繪風格SVG路線圖，含道路紋理、河海景觀與行程編號。北方朝上，台南民宿在北北西，東港在南方沿海，潮州鐵道園區在圓環冷熱冰西南方。09:30台南民宿出發；10:30抵達東港停車場，步行至華僑市場；13:00至15:00潮州鐵道園區為主要親子景點；15:30潮州冷熱冰；17:00潮州牛大福（尚未訂位）。大鮪魚航海樂園改列東港備選景點，不包含在主要行程路線。藍色閃電標記為高雄鳳山Tesla超充與東港行政中心120kW CCS2快充備案，均不在固定行程中；點選標記可開啟Google Maps開車導航。另外在潮州冷熱冰附近設有 P1 潮州新生停車場（新生路110號）與 P2 潮州日式文化園區站停車場（延平路22號旁）的專屬導航卡片，點選即可啟動開車導航。圖中景點可點選開啟Google Maps。道路細節為藝術示意，非導航圖。</desc>
+<desc id="map-desc">依景點大致方位繪製的原創手繪風格SVG路線圖，含道路紋理、河海景觀與行程編號。北方朝上，台南民宿在北北西，東港在南方沿海，潮州鐵道園區在圓環冷熱冰西南方。09:30台南民宿出發；10:30抵達東港停車場，步行至華僑市場；13:00至15:00潮州鐵道園區為主要親子景點；15:30潮州冷熱冰；17:00潮州牛大福（尚未訂位）。大鮪魚航海樂園改列東港備選景點，不包含在主要行程路線。另外在潮州冷熱冰附近設有 P1 潮州新生停車場（新生路110號）與 P2 潮州日式文化園區站停車場（延平路22號旁）的專屬導航卡片，點選即可啟動開車導航。圖中景點可點選開啟Google Maps。道路細節為藝術示意，非導航圖。</desc>
 <defs>
  <clipPath id="paper-map"><rect x="43" y="126" width="1014" height="719" rx="5"/></clipPath>
  <filter id="paper-noise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".46" numOctaves="3" seed="14" result="grain"/><feColorMatrix in="grain" type="matrix" values="0 0 0 0 .35 0 0 0 0 .29 0 0 0 0 .22 0 0 0 .085 0"/></filter>
@@ -355,5 +366,381 @@
 <path d="M55 114L160 112M964 114L1056 111" fill="none" stroke="#c08f77" stroke-width="6" opacity=".56"/>
 <text x="69" y="874" font-family="Noto Sans TC,sans-serif" font-size="13" fill="#6c776b">● 紅虛線＝主行程　◇ 綠色＝備選　P1／P2＝潮州停車導航</text>
 <text x="69" y="892" font-family="Noto Sans TC,sans-serif" font-size="11" fill="#8a8f7e">手繪位置僅示意，請以車機導航為準。</text>
+</svg>
+</template>
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" id="dec25-mobile" class="mobile-map" viewBox="0 0 390 843" width="390" height="843" aria-labelledby="dec25-mobile-title" aria-describedby="dec25-mobile-desc">
+<title id="dec25-mobile-title">台南｜高鐵・三井・總理餐廳</title>
+<desc id="dec25-mobile-desc">北方朝上。紅虛線依序連接高鐵台南站、台南三井 OUTLET（15:20–17:15）與西北方的總理餐廳。台南民宿以獨立住宿標記顯示。道路與水岸為手繪示意。</desc>
+<defs>
+ <clipPath id="dec25-mobile-map-clip"><rect x="18" y="102" width="354" height="288" rx="4"/></clipPath>
+ <pattern id="dec25-mobile-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".8" fill="#a7b095" opacity=".47"/></pattern>
+ <marker id="dec25-mobile-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#ae4c38" stroke-width="1.8"/></marker>
+ <style>
+ #dec25-mobile text{font-family:"Noto Sans TC","PingFang TC",sans-serif;fill:#293631}
+ #dec25-mobile .heading,#dec25-mobile .place,#dec25-mobile .section{font-family:KaiTi,DFKai-SB,"Noto Serif TC",serif;font-weight:700}
+ #dec25-mobile .heading{font-size:24px}
+ #dec25-mobile .place,#dec25-mobile .section{font-size:20px}
+ #dec25-mobile .note,#dec25-mobile .action{font-size:16px}
+ #dec25-mobile .date,#dec25-mobile .time,#dec25-mobile .number{font-family:Georgia,"Noto Sans TC",serif;font-size:18px;font-weight:700}
+ #dec25-mobile .date,#dec25-mobile .time{fill:#984330;font-style:italic}
+ #dec25-mobile .label{font-size:20px;font-weight:700;paint-order:stroke;stroke:#eee9d9;stroke-width:4px;stroke-linejoin:round}
+ #dec25-mobile .water-label{font-size:16px;fill:#375e60}
+ #dec25-mobile .map-note{font-size:16px;fill:#575f44;paint-order:stroke;stroke:#eee9d9;stroke-width:4px;stroke-linejoin:round}
+ #dec25-mobile .road{fill:none;stroke:#c6b48e;stroke-width:2.2;opacity:.7;stroke-linecap:round}
+ #dec25-mobile .route{fill:none;stroke:#ae4c38;stroke-width:3.6;stroke-dasharray:7 7;stroke-linecap:round;marker-end:url(#dec25-mobile-arrow)}
+ #dec25-mobile .card{fill:#f6f0e1;stroke:#ad9872;stroke-width:1.5}
+ #dec25-mobile .green{fill:#e9eee4;stroke:#8ca18d}
+ #dec25-mobile .blue{fill:#e8efeb;stroke:#83a4a1}
+ #dec25-mobile .blog{fill:#ede2ce;stroke:#ad9872}
+ #dec25-mobile .action{fill:#984330}
+ #dec25-mobile a:hover .card,#dec25-mobile a:focus .card{stroke:#984330;stroke-width:3}
+ </style>
+</defs>
+<rect width="390" height="843" fill="#eeeade"/>
+<path d="M8 12Q186 6 382 11L381 835Q184 839 8 834Z" fill="none" stroke="#35443b" stroke-width="1.8"/>
+<path d="M15 15L69 11M323 11L376 15" fill="none" stroke="#b38c6d" opacity=".45" stroke-width="8"/>
+<text x="21" y="52" class="heading">台南｜高鐵・三井・總理餐廳</text>
+<text x="22" y="79" class="date">FRIDAY · 25 DEC 2026</text>
+<rect x="18" y="102" width="354" height="288" rx="4" fill="#eee9d9"/>
+<rect x="18" y="102" width="354" height="288" rx="4" fill="url(#dec25-mobile-dots)"/>
+<path d="M19 103H65Q65 157 54 192T75 260Q97 281 84 310T106 389H19Z" fill="#c7d9d2" stroke="#829c9b" stroke-width="2"/>
+<path d="M64 166Q129 154 166 170T264 172Q318 157 371 173" fill="none" stroke="#a9c6bf" stroke-width="10"/>
+<path d="M26 213q8 -5 16 0m-11 27q8 -5 16 0m-15 77q8 -5 16 0m1 25q8 -5 16 0" fill="none" stroke="#91b7b5" stroke-width="2"/>
+<path d="M145 113l35 1 -5 24 -37 -2zM245 196l41 -3 6 24 -45 4zM116 322l39 -5 7 27 -40 4z" fill="#d8e2d0" stroke="#c4cba9"/>
+<g clip-path="url(#dec25-mobile-map-clip)">
+ <g class="road" transform="translate(20 33) scale(.325 .56)">
+  <use href="#dec25-arteries" stroke-width="12" vector-effect="non-scaling-stroke"/>
+  <use href="#dec25-arteries" style="stroke:#f7e9d0" stroke-width="6"/>
+ </g>
+</g>
+<path class="road" d="M112 109Q109 222 158 308T170 378M79 254Q187 230 231 258T362 255M111 347Q217 303 355 310"/>
+<text x="26" y="280" class="water-label">臺灣海峽</text>
+<text x="26" y="301" class="water-label">TAIWAN STRAIT</text>
+<text x="235" y="151" class="water-label">鹽水溪</text>
+<path class="route" d="M295 347Q273 334 255 321"/>
+<path class="route" d="M221 302C174 279 150 240 130 202"/>
+<g transform="translate(121 185)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">3</text>
+</g>
+<text x="147" y="192" class="label">總理餐廳</text>
+<g transform="translate(200 237)">
+ <path d="M0 16C-8 7-14 1-14 -5a14 14 0 1 1 28 0c0 6-6 12-14 21Z" fill="#e9eee4" stroke="#789580" stroke-width="2"/>
+ <path d="M-8 -5L0 -12L8 -5M-5 -7V3H5V-7" fill="none" stroke="#526e5d" stroke-width="1.6"/>
+</g>
+<text x="220" y="244" class="label">台南民宿</text>
+<g transform="translate(238 310)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">2</text>
+</g>
+<text x="215" y="287" class="label" text-anchor="end">台南三井</text>
+<g transform="translate(295 347)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">1</text>
+</g>
+<text x="272" y="363" class="label" text-anchor="end">高鐵台南站</text>
+<rect x="18" y="102" width="354" height="288" rx="4" fill="none" stroke="#738476" stroke-width="1.6"/>
+<g transform="translate(347 128)">
+ <text x="0" y="0" class="number" text-anchor="middle">N</text>
+ <path d="M0 9L-7 32L0 27L7 32Z" fill="#293631"/>
+</g>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E9%90%B5%E5%8F%B0%E5%8D%97%E7%AB%99" target="_blank" rel="noopener noreferrer" aria-label="高鐵台南站：開啟 Google Maps">
+<g transform="translate(0 407)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">15:13 抵達</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">1</text>
+</g>
+<text x="74" y="54" class="place">高鐵台南站</text>
+<text x="74" y="77" class="note">13:47 新竹出發</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8D%97%E4%B8%89%E4%BA%95OUTLET" target="_blank" rel="noopener noreferrer" aria-label="台南三井 OUTLET：開啟 Google Maps">
+<g transform="translate(0 514)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">15:20–17:15</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">2</text>
+</g>
+<text x="74" y="54" class="place">台南三井 OUTLET</text>
+<text x="74" y="77" class="note">逛街・高鐵站旁</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%B8%BD%E7%90%86%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E5%9B%9B%E6%AE%B5258%E8%99%9F" target="_blank" rel="noopener noreferrer" aria-label="總理餐廳：開啟 Google Maps">
+<g transform="translate(0 621)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">18:00</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">3</text>
+</g>
+<text x="74" y="54" class="place">總理餐廳</text>
+<text x="74" y="77" class="note">8 大 3 小｜西門路四段 258 號</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=23.000115%2C120.246299" target="_blank" rel="noopener noreferrer" aria-label="台南民宿：開啟 Google Maps">
+<g transform="translate(0 728)">
+<path class="card green" d="M18 2Q188 -1 370 2L371 54Q196 57 19 54Z"/>
+<text x="32" y="31" class="place">台南民宿</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<text x="24" y="817" class="note">手繪位置僅示意，請以車機導航為準。</text>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" id="dec26-mobile" class="mobile-map" viewBox="0 0 390 1845" width="390" height="1845" aria-labelledby="dec26-mobile-title" aria-describedby="dec26-mobile-desc">
+<title id="dec26-mobile-title">12月26日｜台南出發，東港、潮州手繪食旅地圖</title>
+<desc id="dec26-mobile-desc">依景點大致方位繪製的原創手繪風格SVG路線圖，含道路紋理、河海景觀與行程編號。北方朝上，台南民宿在北北西，東港在南方沿海，潮州鐵道園區在圓環冷熱冰西南方。09:30台南民宿出發；10:30抵達東港停車場，步行至華僑市場；13:00至15:00潮州鐵道園區為主要親子景點；15:30潮州冷熱冰；17:00潮州牛大福（尚未訂位）。大鮪魚航海樂園改列東港備選景點，不包含在主要行程路線。另外在潮州冷熱冰附近設有 P1 潮州新生停車場（新生路110號）與 P2 潮州日式文化園區站停車場（延平路22號旁）的專屬導航卡片，點選即可啟動開車導航。圖中景點可點選開啟Google Maps。道路細節為藝術示意，非導航圖。</desc>
+<defs>
+ 
+ <pattern id="dec26-mobile-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".8" fill="#a7b095" opacity=".47"/></pattern>
+ <marker id="dec26-mobile-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#ae4c38" stroke-width="1.8"/></marker>
+ <style>
+ #dec26-mobile text{font-family:"Noto Sans TC","PingFang TC",sans-serif;fill:#293631}
+ #dec26-mobile .heading,#dec26-mobile .place,#dec26-mobile .section{font-family:KaiTi,DFKai-SB,"Noto Serif TC",serif;font-weight:700}
+ #dec26-mobile .heading{font-size:24px}
+ #dec26-mobile .place,#dec26-mobile .section{font-size:20px}
+ #dec26-mobile .note,#dec26-mobile .action{font-size:16px}
+ #dec26-mobile .date,#dec26-mobile .time,#dec26-mobile .number{font-family:Georgia,"Noto Sans TC",serif;font-size:18px;font-weight:700}
+ #dec26-mobile .date,#dec26-mobile .time{fill:#984330;font-style:italic}
+ #dec26-mobile .label{font-size:20px;font-weight:700;paint-order:stroke;stroke:#eee9d9;stroke-width:4px;stroke-linejoin:round}
+ #dec26-mobile .water-label{font-size:16px;fill:#375e60}
+ #dec26-mobile .map-note{font-size:16px;fill:#575f44;paint-order:stroke;stroke:#eee9d9;stroke-width:4px;stroke-linejoin:round}
+ #dec26-mobile .road{fill:none;stroke:#c6b48e;stroke-width:2.2;opacity:.7;stroke-linecap:round}
+ #dec26-mobile .route{fill:none;stroke:#ae4c38;stroke-width:3.6;stroke-dasharray:7 7;stroke-linecap:round;marker-end:url(#dec26-mobile-arrow)}
+ #dec26-mobile .card{fill:#f6f0e1;stroke:#ad9872;stroke-width:1.5}
+ #dec26-mobile .green{fill:#e9eee4;stroke:#8ca18d}
+ #dec26-mobile .blue{fill:#e8efeb;stroke:#83a4a1}
+ #dec26-mobile .blog{fill:#ede2ce;stroke:#ad9872}
+ #dec26-mobile .action{fill:#984330}
+ #dec26-mobile a:hover .card,#dec26-mobile a:focus .card{stroke:#984330;stroke-width:3}
+ </style>
+</defs>
+<rect width="390" height="1845" fill="#eeeade"/>
+<path d="M8 12Q186 6 382 11L381 1837Q184 1841 8 1836Z" fill="none" stroke="#35443b" stroke-width="1.8"/>
+<path d="M15 15L69 11M323 11L376 15" fill="none" stroke="#b38c6d" opacity=".45" stroke-width="8"/>
+<text x="21" y="52" class="heading">屏東慢行｜東港・潮州</text>
+<text x="22" y="79" class="date">SATURDAY · 26 DEC 2026</text>
+<rect x="18" y="102" width="354" height="488" rx="4" fill="#eee9d9"/>
+<rect x="18" y="102" width="354" height="488" rx="4" fill="url(#dec26-mobile-dots)"/>
+<path d="M19 103H53Q48 175 81 270T140 401Q155 447 190 499T252 589H19Z" fill="#c7d9d2" stroke="#829c9b" stroke-width="2"/>
+<path d="M371 198Q305 191 267 214T194 242Q139 243 95 298" fill="none" stroke="#a9c6bf" stroke-width="12"/>
+<path d="M371 198Q305 191 267 214T194 242Q139 243 95 298" fill="none" stroke="#cfdbd1" stroke-width="7"/>
+<path d="M287 545q21 -14 43 2t-9 32q-33 -2 -34 -15Z" fill="#c7d9d2" stroke="#829c9b" stroke-width="2"/>
+<path d="M137 210l31 -3 10 25 -35 6zM312 260l37 -6 9 35 -42 1zM179 399l30 1 4 29 -31 5zM270 467l36 3 -8 27 -46 2z" fill="#d8e2d0" stroke="#c4cba9"/>
+<path class="road" d="M98 107Q97 194 149 254T201 374Q219 446 211 482M96 321Q210 292 361 317M180 452Q243 422 279 377T327 296M343 238Q333 366 321 453T301 530M176 390Q239 378 363 391"/>
+<path d="M30 304q8 -5 16 0m3 22q8 -5 16 0m-30 65q8 -5 16 0m26 36q8 -5 16 0m-44 72q8 -5 16 0m50 44q8 -5 16 0" fill="none" stroke="#91b7b5" stroke-width="2"/>
+<text x="28" y="348" class="water-label">臺灣海峽</text>
+<text x="28" y="370" class="water-label">TAIWAN STRAIT</text>
+<text x="216" y="184" class="water-label">GAOPING RIVER</text>
+<text x="287" y="234" class="water-label">高屏溪</text>
+<text x="288" y="574" class="water-label">大鵬灣</text>
+<text x="304" y="439" class="map-note">潮州鎮</text>
+<text x="160" y="285" class="map-note">萬丹鄉</text>
+<text x="182" y="530" class="map-note">東港鎮</text>
+<text x="105" y="317" class="map-note">台 88</text>
+<text x="241" y="473" class="map-note">縣 187</text>
+<text x="306" y="276" class="map-note">縣 185</text>
+<path class="route" d="M101 149C109 231 158 268 170 323S192 400 201 481"/>
+<path class="route" d="M211 499Q222 476 246 447"/>
+<path class="route" d="M262 417Q268 397 281 377"/>
+<path class="route" d="M277 349Q268 333 251 325"/>
+<g transform="translate(101 149)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">1</text>
+</g>
+<text x="126" y="155" class="label">台南民宿</text>
+<g transform="translate(204 500)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">2</text>
+</g>
+<text x="180" y="506" class="label" text-anchor="end">東港停車場</text>
+<g transform="translate(256 431)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">3</text>
+</g>
+<text x="229" y="449" class="label" text-anchor="end">鐵道園區</text>
+<g transform="translate(288 362)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">4</text>
+</g>
+<text x="351" y="393" class="label" text-anchor="end">冷熱冰</text>
+<g transform="translate(235 318)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">5</text>
+</g>
+<text x="260" y="324" class="label">牛大福</text>
+<path d="M224 504Q238 515 251 524" fill="none" stroke="#789580" stroke-width="2" stroke-dasharray="4 5"/>
+<g transform="translate(270 530)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#e9eee4" stroke="#789580" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#789580" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#34533c">?</text>
+</g>
+<text x="294" y="537" class="label">備選</text>
+<rect x="18" y="102" width="354" height="488" rx="4" fill="none" stroke="#738476" stroke-width="1.6"/>
+<g transform="translate(347 128)">
+ <text x="0" y="0" class="number" text-anchor="middle">N</text>
+ <path d="M0 9L-7 32L0 27L7 32Z" fill="#293631"/>
+</g>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=23.000115%2C120.246299" target="_blank" rel="noopener noreferrer" aria-label="台南民宿：開啟 Google Maps"><title>台南民宿・開啟 Google Maps</title>
+<g transform="translate(0 607)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">09:30 DEPART</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">1</text>
+</g>
+<text x="74" y="54" class="place">台南民宿</text>
+<text x="74" y="77" class="note">START</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://maps.app.goo.gl/L2vfGSy43DKkuWUQA" target="_blank" rel="noopener noreferrer" aria-label="東港停車場：開啟 Google Maps"><title>東港停車場・開啟 Google Maps</title>
+<g transform="translate(0 714)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">10:30 到達</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">2</text>
+</g>
+<text x="74" y="54" class="place">東港停車場</text>
+<text x="74" y="77" class="note">步行至華僑市場・少量海鮮</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E6%B8%AF%E5%A4%A7%E9%AE%AA%E9%AD%9A%E8%88%AA%E6%B5%B7%E6%A8%82%E5%9C%92" target="_blank" rel="noopener noreferrer" aria-label="備選景點：大鮪魚航海樂園，開啟Google Maps">
+    <title>備選・大鮪魚航海樂園｜不在主行程路線</title>
+<g transform="translate(0 821)">
+<path class="card green" d="M18 2Q188 -1 370 2L371 72Q196 75 19 72Z"/>
+<text x="32" y="31" class="place">備選｜大鮪魚航海樂園</text>
+<text x="32" y="54" class="note">東港若有餘裕才短停 · 非主要路線</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%BD%AE%E5%B7%9E%E9%8E%AE%E5%85%89%E5%BE%A9%E8%B7%AF461%E8%99%9F%20%E6%BD%AE%E5%B7%9E%E9%90%B5%E9%81%93%E5%9C%92%E5%8D%80" target="_blank" rel="noopener noreferrer" aria-label="潮州鐵道園區・13:00到達，開啟Google Maps">
+    <title>13:00–15:00 潮州鐵道園區｜主景點，開啟Google Maps</title>
+<g transform="translate(0 905)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">13:00–15:00</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">3</text>
+</g>
+<text x="74" y="54" class="place">潮州鐵道園區</text>
+<text x="74" y="77" class="note">火車文物・親子主要景點</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<a href="https://bunnyann.tw/chaozhou-railway2025/" target="_blank" rel="noopener noreferrer" aria-label="閱讀小兔小安潮州鐵道園區介紹">
+<g transform="translate(0 1012)">
+<path class="card blog" d="M18 2Q188 -1 370 2L371 54Q196 57 19 54Z"/>
+<text x="32" y="31" class="place">↗ 小兔小安・網誌介紹</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B1%8F%E6%9D%B1%20%E6%BD%AE%E5%B7%9E%20%E6%AD%A3%E8%80%81%E7%89%8C%E5%86%B7%E7%86%B1%E5%86%B0" target="_blank" rel="noopener noreferrer" aria-label="屏東 潮州 正老牌冷熱冰：開啟 Google Maps"><title>屏東 潮州 正老牌冷熱冰・開啟 Google Maps</title>
+<g transform="translate(0 1078)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">15:30 到達</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">4</text>
+</g>
+<text x="74" y="54" class="place">潮州圓環冷熱冰</text>
+<text x="74" y="77" class="note">午後甜點・彈性散步</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<text x="25" y="1207" class="section">🅿 潮州停車</text>
+<text x="25" y="1231" class="note">點選 P1／P2 開啟導航</text>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%BD%AE%E5%B7%9E%E9%8E%AE%E6%96%B0%E7%94%9F%E8%B7%AF110%E8%99%9F%20%E6%BD%AE%E5%B7%9E%E6%96%B0%E7%94%9F%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="潮州新生停車場：開啟 Google Maps 開車導航">
+ <title>P1 潮州新生停車場・新生路 110 號｜開車導航</title>
+<g transform="translate(0 1244)">
+<path class="card blue" d="M18 2Q188 -1 370 2L371 72Q196 75 19 72Z"/>
+<text x="74" y="31" class="place">新生停車場</text>
+<text x="74" y="54" class="note">新生路 110 號</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+<rect x="27" y="16" width="36" height="23" rx="8" fill="#42778a"/>
+<text x="45" y="33" class="number" text-anchor="middle" style="fill:#fff9ee">P1</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%BD%AE%E5%B7%9E%E9%8E%AE%E5%BB%B6%E5%B9%B3%E8%B7%AF22%E8%99%9F%E6%97%81%20%E6%BD%AE%E5%B7%9E%E6%97%A5%E5%BC%8F%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="潮州日式文化園區站停車場：開啟 Google Maps 開車導航">
+ <title>P2 潮州日式文化園區站停車場・延平路 22 號旁｜開車導航</title>
+<g transform="translate(0 1328)">
+<path class="card blue" d="M18 2Q188 -1 370 2L371 72Q196 75 19 72Z"/>
+<text x="74" y="31" class="place">日式園區站停車</text>
+<text x="74" y="54" class="note">延平路 22 號旁</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+<rect x="27" y="16" width="36" height="23" rx="8" fill="#42778a"/>
+<text x="45" y="33" class="number" text-anchor="middle" style="fill:#fff9ee">P2</text>
+</g>
+</a>
+<a href="https://maps.app.goo.gl/RZxHBveVV4Ezqx779" target="_blank" rel="noopener noreferrer" aria-label="牛大福：開啟 Google Maps"><title>牛大福・開啟 Google Maps</title>
+<g transform="translate(0 1412)">
+<path class="card " d="M18 2Q188 -1 370 2L371 95Q196 98 19 95Z"/>
+<text x="74" y="26" class="time">17:00 到達</text>
+<g transform="translate(46 43)">
+ <circle r="19" fill="#f7f2e6"/>
+ <circle r="16" fill="#ae4c38" stroke="#c67560" stroke-width="1.5"/>
+ <circle r="12" fill="none" stroke="#c67560" opacity=".65"/>
+ <text x="0" y="6" class="number" text-anchor="middle" style="fill:#fff9ed">5</text>
+</g>
+<text x="74" y="54" class="place">牛大福</text>
+<text x="74" y="77" class="note">全牛料理・沙茶火鍋｜尚未訂位</text>
+<text x="346" y="32" class="action" aria-hidden="true">↗</text>
+</g>
+</a>
+<text x="25" y="1541" class="section">🅿 晚餐停車｜牛大福</text>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%BD%AE%E5%B7%9E%E9%8E%AE%20%E6%BD%AE%E5%B7%9E%E9%8E%AE%E7%AC%AC%E4%B8%80%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="潮州鎮第一立體停車場：開啟 Google Maps 開車導航">
+<g transform="translate(0 1553)">
+<path class="card blue" d="M18 2Q188 -1 370 2L371 72Q196 75 19 72Z"/>
+<text x="32" y="31" class="place">① 潮州鎮第一立體停車場 ↗</text>
+<text x="32" y="54" class="note">步行約 4 分｜20 元／時｜公園路近中山路</text>
+</g>
+</a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%BD%AE%E5%B7%9E%E8%BB%8A%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="潮州車站停車場：開啟 Google Maps 開車導航">
+<g transform="translate(0 1637)">
+<path class="card blue" d="M18 2Q188 -1 370 2L371 72Q196 75 19 72Z"/>
+<text x="32" y="31" class="place">② 潮州車站停車場 ↗</text>
+<text x="32" y="54" class="note">步行約 8 分｜每半小時 15 元</text>
+</g>
+</a>
+<text x="25" y="1744" class="note"><tspan fill="#984330">● 紅虛線＝主行程</tspan>　<tspan x="25" dy="23" fill="#34533c">◇ 綠色＝備選</tspan>　<tspan x="25" dy="23" fill="#315761">P1／P2＝潮州停車導航</tspan></text>
+<text x="25" y="1818" class="note">手繪位置僅示意，請以車機導航為準。</text>
 </svg>
 </main></body></html>
